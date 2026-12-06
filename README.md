@@ -1,18 +1,16 @@
- <div align="center">
+
+<div align="center">
 
 # ✨ VAKA SREE
 
-### `Computer Science Student` | `Developer` | `Tech Enthusiast`
+### Computer Science Student | Developer | Tech Enthusiast
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C7FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;Exploring+AI+%26+Cybersecurity;Building+Projects+with+Python;Learning+Something+New+Every+Day!" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C7FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;Exploring+AI+%26+Machine+Learning;Building+Projects+with+Python;Learning+Something+New+Every+Day!" alt="Typing introduction"/>
 
 <p>
-  <a href="https://github.com/SREE-3105">
-    <img src="https://img.shields.io/badge/GitHub-SREE--3105-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="mailto:sreevaka31@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+  <img src="https://img.shields.io/badge/GitHub-SREE--3105-181717?style=for-the-badge&logo=github"/>
+  <img src="https://img.shields.io/badge/Focus-AI%20%26%20ML-blueviolet?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Learning-Everyday-success?style=for-the-badge"/>
 </p>
 
 </div>
@@ -21,13 +19,9 @@
 
 ## 👩‍💻 About Me
 
-<div align="center">
-
-🎓 **B.Tech CSE Student @ KLH University**
+🎓 **B.Tech Computer Science Student @ KLH University**
 
 💡 Passionate about technology, innovation and problem-solving.
-
-</div>
 
 - 🔭 Working on AI, Machine Learning and Software Development projects.
 - 🌱 Exploring Cybersecurity, Cloud Computing and emerging technologies.
@@ -35,7 +29,9 @@
 - ☁️ Familiar with AWS, Microsoft Azure, Git and GitHub.
 - 🏆 Co-Leader of ABC (Algorand Blockchain Club).
 - 📊 Academic CGPA: **9.0 / 10**
-- ⚡ My motto: **Learn. Build. Innovate. Repeat.**
+- ⚡ Motto: **Learn. Build. Innovate. Repeat.**
+
+---
 
 ## ⚡ Tech Arsenal
 
@@ -43,15 +39,15 @@
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python" />
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python" alt="Programming languages"/>
 
 ### Web Development & Tools
 
-<img src="https://skillicons.dev/icons?i=html,git,github,vscode,jupyter,latex" />
+<img src="https://skillicons.dev/icons?i=html,git,github,vscode,jupyter,latex" alt="Development tools"/>
 
 ### Cloud & Technologies
 
-<img src="https://skillicons.dev/icons?i=aws,azure" />
+<img src="https://skillicons.dev/icons?i=aws,azure" alt="Cloud technologies"/>
 
 </div>
 
@@ -86,6 +82,7 @@
 
 </td>
 </tr>
+
 <tr>
 <td width="50%">
 
@@ -116,7 +113,7 @@
 
 ---
 
-## 🏆 Certifications & Achievements
+## 🏅 Certifications & Achievements
 
 - ☁️ AWS Cloud Fundamentals
 - ☁️ Microsoft Azure AI Fundamentals
@@ -127,37 +124,72 @@
 
 ---
 
-## 🏅 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=SREE-3105&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" />
-
-</div>
-
----
-
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SREE-3105&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+### 👩‍💻 Profile Overview
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SREE-3105&layout=compact&theme=tokyonight&hide_border=true" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/overview.dark.svg"/>
+  <img src="./assets/overview.light.svg" width="100%" alt="GitHub overview"/>
+</picture>
 
-<br/>
+### 🔥 Contribution Momentum
 
-<img width="70%" src="https://streak-stats.demolab.com?user=SREE-3105&theme=tokyonight&hide_border=true" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/momentum.dark.svg"/>
+  <img src="./assets/momentum.light.svg" width="100%" alt="Contribution momentum"/>
+</picture>
 
-</div>
+### 📈 Contribution Statistics
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions.dark.svg"/>
+  <img src="./assets/contributions.light.svg" width="100%" alt="Contribution statistics"/>
+</picture>
 
-## 📈 Contribution Activity
+### 🗓️ Lifetime Contributions
 
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/lifetime.dark.svg"/>
+  <img src="./assets/lifetime.light.svg" width="100%" alt="Lifetime contributions"/>
+</picture>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SREE-3105&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+### 📊 Contribution Composition
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/composition.dark.svg"/>
+  <img src="./assets/composition.light.svg" width="100%" alt="Contribution composition"/>
+</picture>
+
+### ⏰ Activity Rhythm
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/rhythm.dark.svg"/>
+  <img src="./assets/rhythm.light.svg" width="100%" alt="GitHub activity rhythm"/>
+</picture>
+
+### 💻 Programming Languages
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/languages.dark.svg"/>
+  <img src="./assets/languages.light.svg" width="100%" alt="Programming language statistics"/>
+</picture>
+
+### 📁 Repository Statistics
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/repositories.dark.svg"/>
+  <img src="./assets/repositories.light.svg" width="100%" alt="Repository statistics"/>
+</picture>
+
+### 🚀 Project Portfolio
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio.dark.svg"/>
+  <img src="./assets/portfolio.light.svg" width="100%" alt="Project portfolio"/>
+</picture>
 
 </div>
 
@@ -168,9 +200,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SREE-3105/SREE-3105/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SREE-3105/SREE-3105/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/SREE-3105/SREE-3105/output/github-contribution-grid-snake.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SREE-3105/SREE-3105/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SREE-3105/SREE-3105/output/github-contribution-grid-snake.svg"/>
+  <img src="https://raw.githubusercontent.com/SREE-3105/SREE-3105/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake animation"/>
 </picture>
 
 </div>
@@ -192,19 +224,19 @@
 <div align="center">
 
 <a href="https://github.com/SREE-3105">
-<img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github"/>
 </a>
 
 <a href="mailto:sreevaka31@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=SREE-3105&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS" />
+<img src="https://komarev.com/ghpvc/?username=SREE-3105&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS" alt="Profile views"/>
 
 ### 💙 Thanks for visiting my profile!
 
-**"Dream. Code. Create. Repeat."**
+**Dream. Code. Create. Repeat.**
 
 </div>
