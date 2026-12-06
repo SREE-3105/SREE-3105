@@ -21,33 +21,21 @@
 
 ## 👩‍💻 About Me
 
-```python
-class Developer:
-    def __init__(self):
-        self.name = "Vaka Sree"
-        self.education = "B.Tech CSE @ KLH University"
-        self.cgpa = 9.0
-        self.interests = [
-            "Artificial Intelligence",
-            "Machine Learning",
-            "Cybersecurity",
-            "Software Development"
-        ]
-        self.languages = ["C", "C++", "Java", "Python"]
-        self.current_focus = "Building real-world projects"
+<div align="center">
 
-    def motto(self):
-        return "Learn. Build. Innovate. Repeat."
-```
+🎓 **B.Tech CSE Student @ KLH University**
 
-- 🎓 Computer Science undergraduate at **KLH University**
-- 📊 CGPA: **9.0 / 10**
-- 🧠 Interested in AI, ML, Cybersecurity and emerging technologies
-- ☁️ Exploring AWS and Microsoft Azure
-- 🚀 Building projects that combine creativity and technology
-- 🤝 Co-Leader of ABC (Algorand Blockchain Club)
+💡 Passionate about technology, innovation and problem-solving.
 
----
+</div>
+
+- 🔭 Working on AI, Machine Learning and Software Development projects.
+- 🌱 Exploring Cybersecurity, Cloud Computing and emerging technologies.
+- 💻 Programming in C, C++, Java and Python.
+- ☁️ Familiar with AWS, Microsoft Azure, Git and GitHub.
+- 🏆 Co-Leader of ABC (Algorand Blockchain Club).
+- 📊 Academic CGPA: **9.0 / 10**
+- ⚡ My motto: **Learn. Build. Innovate. Repeat.**
 
 ## ⚡ Tech Arsenal
 
