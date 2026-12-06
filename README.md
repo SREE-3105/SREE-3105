@@ -1,13 +1,19 @@
  <div align="center">
 
-# 👋 Hi, I'm Vaka Sree!
+# ✨ VAKA SREE
 
-### 💻 Computer Science Undergraduate | Aspiring Software Developer | AI & Cybersecurity Enthusiast
+### `Computer Science Student` | `Developer` | `Tech Enthusiast`
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Always+Learning+Something+New!;Building+Projects+That+Matter;Exploring+AI+%26+Cybersecurity" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C7FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;Exploring+AI+%26+Cybersecurity;Building+Projects+with+Python;Learning+Something+New+Every+Day!" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-SREE--3105-181717?style=for-the-badge&logo=github)](https://github.com/SREE-3105)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sreevaka31@gmail.com)
+<p>
+  <a href="https://github.com/SREE-3105">
+    <img src="https://img.shields.io/badge/GitHub-SREE--3105-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="mailto:sreevaka31@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
 </div>
 
@@ -15,72 +21,110 @@
 
 ## 👩‍💻 About Me
 
-- 🎓 B.Tech Computer Science and Engineering student at **KLH University**.
-- 📊 Maintaining a **9.0 CGPA**.
-- 💻 Interested in Programming, Artificial Intelligence, and Cybersecurity.
-- 🤖 Exploring Machine Learning, Explainable AI, and emerging technologies.
-- 🌐 Experienced in developing academic projects involving robotics, automation, and AI.
-- 🚀 Passionate about learning new technologies and solving real-world problems.
-- 🤝 Enjoy collaborating with teams and participating in technical events.
-- ⚡ Fun fact: I love exploring technology and turning ideas into projects!
+```python
+class Developer:
+    def __init__(self):
+        self.name = "Vaka Sree"
+        self.education = "B.Tech CSE @ KLH University"
+        self.cgpa = 9.0
+        self.interests = [
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Cybersecurity",
+            "Software Development"
+        ]
+        self.languages = ["C", "C++", "Java", "Python"]
+        self.current_focus = "Building real-world projects"
+
+    def motto(self):
+        return "Learn. Build. Innovate. Repeat."
+```
+
+- 🎓 Computer Science undergraduate at **KLH University**
+- 📊 CGPA: **9.0 / 10**
+- 🧠 Interested in AI, ML, Cybersecurity and emerging technologies
+- ☁️ Exploring AWS and Microsoft Azure
+- 🚀 Building projects that combine creativity and technology
+- 🤝 Co-Leader of ABC (Algorand Blockchain Club)
 
 ---
 
-## 🛠️ Tech Stack
+## ⚡ Tech Arsenal
 
-### 💻 Programming Languages
+<div align="center">
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+### Programming Languages
 
-### 🌐 Web Technologies
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python" />
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+### Web Development & Tools
 
-### ☁️ Cloud & Developer Tools
+<img src="https://skillicons.dev/icons?i=html,git,github,vscode,jupyter,latex" />
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+### Cloud & Technologies
 
-### 📚 Other Tools
+<img src="https://skillicons.dev/icons?i=aws,azure" />
 
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
-![MS Office](https://img.shields.io/badge/Microsoft_Office-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white)
+</div>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. 🫀 Explainable ML Framework for Heart Disease Prediction
+<table>
+<tr>
+<td width="50%">
 
-- Combined Logistic Regression, Random Forest, SVM, and XGBoost.
-- Implemented feature selection and weighted soft voting.
-- Used SHAP and LIME for explainable predictions.
-- Developed an interactive model comparison website.
+### 🫀 Heart Disease Prediction
 
-### 2. 🌐 WebSentinel – Website Monitoring System
+**Explainable ML Framework**
 
-- Developed a Python and Azure Functions-based website monitoring system.
-- Stored website snapshots using Azure Blob Storage.
-- Implemented website change detection using `difflib`.
-- Created a dashboard and email alerts for major changes.
+- Logistic Regression
+- Random Forest, SVM & XGBoost
+- SHAP and LIME explainability
+- Interactive model comparison
 
-### 3. 🛡️ AI-Powered Cyberbullying Detection System
+</td>
+<td width="50%">
 
-- Explored NLP and sentiment analysis for identifying harmful online content.
-- Used behavioural pattern recognition concepts.
-- Designed severity classification and real-time alerting concepts.
+### 🌐 WebSentinel
 
-### 4. 🤖 Bluetooth Robot Car & Automatic Street Light
+**Website Monitoring System**
 
-- Worked on Bluetooth-controlled robotics.
-- Explored automation using electronic components and sensors.
-- Developed academic projects focused on practical applications.
+- Python and Azure Functions
+- Azure Blob Storage
+- Website change detection
+- Dashboard and email alerts
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🛡️ Cyberbullying Detection
+
+**AI-Powered Detection System**
+
+- NLP and sentiment analysis
+- Behavioural pattern recognition
+- Severity classification
+- Real-time alerting concepts
+
+</td>
+<td width="50%">
+
+### 🤖 Robotics & Automation
+
+**Academic Projects**
+
+- Bluetooth Robot Car
+- Automatic Street Light
+- Embedded systems
+- Automation concepts
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -89,64 +133,90 @@
 - ☁️ AWS Cloud Fundamentals
 - ☁️ Microsoft Azure AI Fundamentals
 - 💻 C Essentials 1 – Cisco Networking Academy
-- 🔧 Getting Started with Git and GitHub – IBM, Coursera
-- 🛰️ Remote Sensing Data Analytics for Crop Production Forecasting – ISRO
+- 🔧 Getting Started with Git and GitHub – IBM / Coursera
+- 🛰️ Remote Sensing Data Analytics – ISRO
 - 🌐 Introduction to Networking – NVIDIA
 
 ---
 
-## 👩‍💼 Experience & Leadership
-
-- 🚀 Participated in hackathons and coding competitions.
-- 🤝 Volunteered at multiple hackathons and supported event coordination.
-- 🎯 Organized and coordinated college events.
-- 🔗 Served as **Co-Leader of ABC (Algorand Blockchain Club)**, contributing to club activities and event organization.
-
----
-
-## 📊 GitHub Statistics
+## 🏅 GitHub Trophies
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=SREE-3105&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SREE-3105&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=SREE-3105&theme=tokyonight&hide_border=true" />
+<img src="https://github-profile-trophy.vercel.app/?username=SREE-3105&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" />
 
 </div>
 
 ---
 
-## 🎯 Areas of Interest
-
-- Artificial Intelligence & Machine Learning
-- Cybersecurity
-- Software Development
-- Cloud Computing
-- Data Structures & Algorithms
-- Emerging Technologies
-
----
-
-## 🌐 Let's Connect!
+## 📊 GitHub Analytics
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-SREE--3105-181717?style=for-the-badge&logo=github)](https://github.com/SREE-3105)
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SREE-3105&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-[![Gmail](https://img.shields.io/badge/Gmail-sreevaka31%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sreevaka31@gmail.com)
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SREE-3105&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=SREE-3105&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
+## 📈 Contribution Activity
+
 <div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SREE-3105&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+
+</div>
+
+---
+
+## 🐍 Watch My Contributions Get Eaten!
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SREE-3105/SREE-3105/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SREE-3105/SREE-3105/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/SREE-3105/SREE-3105/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
+
+</div>
+
+---
+
+## 🎯 Currently Exploring
+
+- 🤖 Artificial Intelligence & Machine Learning
+- 🔐 Cybersecurity and secure applications
+- ☁️ Cloud Computing
+- 💡 Problem Solving and Data Structures
+- 🚀 Building innovative software projects
+
+---
+
+## 🌐 Let's Connect
+
+<div align="center">
+
+<a href="https://github.com/SREE-3105">
+<img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github" />
+</a>
+
+<a href="mailto:sreevaka31@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=SREE-3105&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS" />
 
 ### 💙 Thanks for visiting my profile!
 
-**"Keep Learning. Keep Building. Keep Growing."**
-
-<img src="https://komarev.com/ghpvc/?username=SREE-3105&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile Views" />
+**"Dream. Code. Create. Repeat."**
 
 </div>
